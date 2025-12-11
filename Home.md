@@ -12,7 +12,7 @@ Le portail officiel Lise repose sur des technologies web vieillissantes (JSF), c
 ### Liens Rapides
 * **[Guide Utilisateur](Features-Overview) :** Configurez votre Agenda, votre Tabagn'ss et vos notifications.
 * **[Guide Développeur](Installation-&-Setup) :** Contribuer au projet et le lancer localement.
-* **[Politique de Confidentialité](Privacy-Policy) :** Comment nous gérons vos données académiques.
+* **[Politique de Confidentialité](Privacy-Policy) :** Comment sont gérer les données académiques.
 
 ### Stack Technique
 * **Framework :** Next.js 15 (App Router)
