@@ -4,10 +4,10 @@
 
 ### Pourquoi Better Lise ?
 Le portail officiel Lise repose sur des technologies web vieillissantes (JSF), ce qui peut le rendre lent et difficile à utiliser sur smartphone. Better Lise comble ce vide en offrant :
-* 🚀 **Vitesse :** Une interface réactive basée sur Next.js.
-* 📱 **Mobile First :** Conçue comme une PWA (Progressive Web App).
+* 📱 **mobile First:** Conçue comme une PWA (Progressive Web App).
 * 📊 **Analytique :** Distributions des notes et statistiques de promo.
 * 🔮 **Simulation :** Estimation de vos moyennes avec des coefficients communautaires.
+* 🎁 **Gamification :** Features d'ouverture de notes type caisses cs-go.
 
 ### Liens Rapides
 * **[Guide Utilisateur](Features-Overview) :** Configurez votre Agenda, votre Tabagn'ss et vos notifications.
