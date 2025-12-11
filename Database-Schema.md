@@ -5,7 +5,7 @@ Better Lise utilise **PostgreSQL** comme système de gestion de base de données
 > **Note importante sur la confidentialité :**
 > Conformément à la politique de confidentialité, le mot de passe Lise n'est **jamais** stocké. L'emploi du temps et les détails des absences (la table dans la base est vide et n'est pas utilisée) ne sont pas non plus stockés en base de données (ils sont récupérés à la volée). 
 
-## Diagramme Entité-Relation (ERD)
+## Diagramme Entité-Relation
 
 ```mermaid
 erDiagram
