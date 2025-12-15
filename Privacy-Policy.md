@@ -1,6 +1,6 @@
 # Politique de Confidentialité de Better Lise
 
-**MAJ:** 8 décembre 2025
+**MAJ:** 15 décembre 2025
 
 Better Lise est un projet étudiant non officiel, développé pour offrir une meilleure expérience de Lise.
 
@@ -108,4 +108,4 @@ Un minimum de services tiers est utilisé.
 
 Pour toute question ou pour toute demande de suppression de données, contactez:
 
-**louis.chabanon@gadz.org**
+**louis.chabanon@gmail.com**
