@@ -18,7 +18,7 @@ L'application est construite autour de l'écosystème TypeScript/Node.js.
 
 ## Structure du Projet
 
-L'arborescence suit les conventions du **Next.js App Router**, séparant clairement la logique serveur, l'interface utilisateur et les utilitaires.
+L'arborescence suit les conventions du **Next.js App Router**, qui sépare la logique serveur, l'interface utilisateur et les utilitaires.
 
 ```bash
 better-lise/
