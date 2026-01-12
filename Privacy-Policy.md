@@ -87,7 +87,7 @@ Pour le confort d'utilisation, certaines préférences sont stockées directemen
 
 Un minimum de services tiers est utilisé.
 
-* **Vercel** : L'application est hébergée sur Vercel. Des données d'analyse (Vercel Analytics) et de performance (Speed Insights) sont collectées par Vercel. Celles-ci sont anonymes et respectueuses de la vie privée (elles n'utilisent pas de cookies).
+* **IRESAM** : L'application est hébergée par l'association IRESAM. IRESAM n'a pas accès aux données de l'application.
 * **Crous** : Les menus sont récupérés via des sources publiques, aucune donnée vous concernant n'est envoyée au Crous.
 * **Prisma** : Hébergement de la base de données.
 * **PostHog** : Pour que l'utilisation de l'application soit comprise (ex: "quels boutons sont les plus cliqués ?", "quelle vue est la plus populaire ?") et que les bugs soient corrigés, PostHog est utilisé.
