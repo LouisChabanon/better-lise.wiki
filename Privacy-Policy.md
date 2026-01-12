@@ -1,6 +1,6 @@
 # Politique de Confidentialité de Better Lise
 
-**MAJ:** 15 décembre 2025
+**MAJ:** 12 janvier 2026
 
 Better Lise est un projet étudiant non officiel, développé pour offrir une meilleure expérience de Lise.
 
@@ -32,7 +32,7 @@ Des informations sont collectées de deux manières : celles fournies (les ident
 
 ### Données Académiques Stockées (Base de Données)
 
-Pour que les performances soient améliorées et que des fonctionnalités uniques soient offertes, les informations suivantes sont sauvegardées dans la base de données sécurisée :
+Les informations suivantes sont sauvegardées dans la base de données :
 
 * **Les Notes (`Grade`)** : Le détail des notes (code du devoir, libellé, note, date, commentaire, professeurs) est stocké.
 
