@@ -12,7 +12,7 @@ Il est expliqué ici, quelles informations sont collectées, pourquoi elles sont
 
 1.  **Le mot de passe Lise n'est JAMAIS stocké.** Il est utilisé une seule fois pour la connexion, puis est immédiatement oublié.
 2.  **Certaines données sont stockées en base de données**: L'identifiant (ex: 2024-1234), les notes, votre demi-promo (ex: GIM1), votre Tabagn'ss, vos succès (achievements) et vos abonnements aux notifications.
-3.  **Pourquoi les notes sont-elles stockées ?** Pourquoi stocker les notes ? Pour calculer des **statistiques anonymes** (moyennes, distributions) et permettre le fonctionnement du simulateur de moyenne sans recharger Lise en permanence.
+3.  **Pourquoi les notes sont-elles stockées ?** Pour calculer des **statistiques anonymes** (moyennes, distributions) et permettre le fonctionnement du simulateur de moyenne sans recharger Lise en permanence.
 4.  **L'emploi du temps et les absences ne sont PAS stockés** sur les serveurs de l'application. Ils sont récupérés "à la volée" depuis Lise à chaque consultation.
 5.  **Notifications**: Si vous activez les notifications, l'information est stocké dans la base. 
 6.  **Le suivi analytique** (qui sert à améliorer l'application) **peut être désactivé** à tout moment dans les paramètres.
