@@ -1,6 +1,6 @@
 # Politique de Confidentialité de Better Lise
 
-**MAJ:** 12 janvier 2026
+**MAJ:** 8 juin 2026
 
 Better Lise est un projet étudiant non officiel, développé pour offrir une meilleure expérience de Lise.
 
@@ -89,7 +89,6 @@ Un minimum de services tiers est utilisé.
 
 * **IRESAM** : L'application est hébergée par l'association IRESAM. IRESAM n'a pas accès aux données de l'application.
 * **Crous** : Les menus sont récupérés via des sources publiques, aucune donnée vous concernant n'est envoyée au Crous.
-* **Prisma** : Hébergement de la base de données.
 * **PostHog** : Pour que l'utilisation de l'application soit comprise (ex: "quels boutons sont les plus cliqués ?", "quelle vue est la plus populaire ?") et que les bugs soient corrigés, PostHog est utilisé.
 
 **Le contrôle est possible :** Ce suivi peut être désactivé à tout moment. La case **"Envoyer des statistiques anonymes"** doit simplement être décochée dans les paramètres de l'application.
